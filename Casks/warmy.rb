@@ -1,6 +1,6 @@
 cask "warmy" do
-  version "1.0.38"
-  sha256 "2bce1f930096ba5116381d06e4209837fdec1930e5edcf14cae25a9535fcd875"
+  version "1.0.40"
+  sha256 "a6d3d50350b24f437091c3c7cf9ac28b046fdfde35bd96b58da8b044675641b9"
 
   url "https://warmy.dev/dl/Warmy-#{version}.dmg"
   name "Warmy"
