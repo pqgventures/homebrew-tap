@@ -1,6 +1,6 @@
 cask "warmy" do
-  version "1.0.41"
-  sha256 "4a73db343bddb917b35702ee77da62ad0304cab8cf67145c7bcd35cfc8f0eab6"
+  version "1.0.42"
+  sha256 "80c74afcade8982a7e3bbcae3c0d35d0560df8ae5cb6793bfe4a9058c6a39cb4"
 
   url "https://warmy.dev/dl/Warmy-#{version}.dmg"
   name "Warmy"
@@ -13,7 +13,6 @@ cask "warmy" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "Warmy.app"
